@@ -1,0 +1,6 @@
+{
+  "name": "e-Presensi Pegawai (Supabase + GitHub)",
+  "description": "Aplikasi e-Presensi Pegawai hasil migrasi dari Google Apps Script & Google Sheets ke Supabase dan GitHub Pages lengkap dengan dashboard notifikasi WhatsApp, manajemen pengguna berbasis peran, dan panduan migrasi database yang aman.",
+  "requestFramePermissions": ["camera", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
